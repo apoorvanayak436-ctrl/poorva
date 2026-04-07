@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "naveen04jan/my-python-app"
+        DOCKER_IMAGE = "apoorvanayak436-ctrl/my-python-app1"
         DOCKER_TAG = "latest"
     }
 
@@ -17,7 +17,7 @@ pipeline {
         stage('Login to DockerHub') {
             steps {
                 withCredentials([usernamePassword(
-                    credentialsId: 'dockerhub-credentials',
+                    credentialsId: '12',
                     usernameVariable: 'USER',
                     passwordVariable: 'PASS'
                 )]) {
