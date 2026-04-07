@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "apoorvanayak436-ctrl/my-python-app1"
+        DOCKER_IMAGE = "34576/my-python-app1"
         DOCKER_TAG = "latest"
     }
 
